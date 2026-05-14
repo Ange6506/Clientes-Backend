@@ -9,28 +9,6 @@ Antes de ejecutar el proyecto debes tener instalado:
 - XAMPP
 - IntelliJ IDEA Community
 
-Configuración del Backend
-Crear proyecto Spring Boot:
-- Configuración | Valor 
-- Project | Maven
-- Language | Java 
-- Spring Boot | Última versión estable
-- Group | com.example 
-- Artifact | Backend
-- Packaging | Jar
-- Java | 17 o 21
-
-Dependencias necesarias
-- Spring Web
-- Spring Data JPA
-- MySQL Driver
-- Lombok
-  
-  Descargar el proyecto, descomprimir y abrirlo en IntelliJ IDEA Community.
-
-Correr el Backend:
-.\mvnw.cmd spring-boot:run
-
 
 Configuración Base de Datos
 Abrir XAMPP
@@ -66,6 +44,29 @@ FOREIGN KEY (customer_id) REFERENCES customers(id)
 );
 
 continuar para crear las tablas.
+
+
+Configuración del Backend
+Crear proyecto Spring Boot:
+- Configuración | Valor 
+- Project | Maven
+- Language | Java 
+- Spring Boot | Última versión estable
+- Group | com.example 
+- Artifact | Backend
+- Packaging | Jar
+- Java | 17 o 21
+
+Dependencias necesarias
+- Spring Web
+- Spring Data JPA
+- MySQL Driver
+- Lombok
+  
+  Descargar el proyecto, descomprimir y abrirlo en IntelliJ IDEA Community.
+
+Correr el Backend:
+.\mvnw.cmd spring-boot:run
 
 
 
